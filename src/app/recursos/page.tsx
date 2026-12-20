@@ -361,6 +361,34 @@ export default function RecursosPage() {
       {/* ============================================================ */}
       {/*                   RESOURCE CARDS GRID                         */}
       {/* ============================================================ */}
+      {/* ── Curso gratuito en YouTube ── */}
+      <section className="py-10 sm:py-14 px-4 sm:px-6">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-6">
+            <span className="inline-block text-violet-400 text-xs font-sans font-semibold tracking-[0.3em] uppercase mb-3">Curso gratuito</span>
+            <h2 className="text-2xl sm:text-3xl font-serif font-semibold text-foreground">Reconectá con tu Yo Superior</h2>
+            <p className="text-foreground/60 font-sans text-sm max-w-2xl mx-auto mt-2">
+              El primer nivel teórico de Registros Akáshicos, en video y directo desde YouTube.
+            </p>
+          </div>
+          <div className="relative w-full overflow-hidden rounded-2xl border border-violet-500/25 bg-mystic-900/40" style={{ paddingTop: "56.25%" }}>
+            <iframe
+              src="https://www.youtube.com/embed?listType=search&list=Reconect%C3%A1%20con%20tu%20Yo%20Superior%20Registros%20Ak%C3%A1shicos"
+              title="Reconectá con tu Yo Superior – Curso gratuito de Registros Akáshicos"
+              className="absolute inset-0 h-full w-full"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              loading="lazy"
+            />
+          </div>
+          <div className="text-center mt-4">
+            <a href="https://www.youtube.com/results?search_query=Reconect%C3%A1+con+tu+Yo+Superior+Registros+Ak%C3%A1shicos" target="_blank" rel="noopener noreferrer" className="text-violet-300 hover:text-violet-200 text-sm font-sans underline underline-offset-4">
+              Ver en YouTube
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section className="py-10 sm:py-16 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto">
           {fetchError && (

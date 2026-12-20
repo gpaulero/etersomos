@@ -191,6 +191,7 @@ function PaymentSuccessContent() {
   const config = getConfig(orderType);
   const isCrystal = orderType === "crystal_order";
   const isResource = orderType === "resource_purchase";
+  const isOraculo = isResource && (((orderInfo as any)?.extraData?.tipo === "oraculo") || /oráculo|oraculo/i.test(orderInfo?.resourceTitle || ""));
 
   // Build download URL for resource purchase
   const downloadUrl = isResource && downloadToken && orderInfo?.r2Key
@@ -240,12 +241,12 @@ function PaymentSuccessContent() {
                 {config.successTitle}
               </h1>
               <p className="text-foreground/60">
-                {config.successMessage(orderInfo?.customerName || "")}
+                {isOraculo ? `¡Gracias, ${orderInfo?.customerName || ""}! Tu contribución fue confirmada. La entrega de tu tirada demora aproximadamente una semana y la verás en tu Aula Virtual.` : config.successMessage(orderInfo?.customerName || "")}
               </p>
             </motion.div>
 
             {/* Download button for resource purchase */}
-            {isResource && downloadUrl && (
+            {isResource && !isOraculo && downloadUrl && (
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
