@@ -139,6 +139,7 @@ const navLinksData = [
   { label: "Mentorías", href: "/mentorias", cmsKey: 'nav.link_mentorias' },
   { label: "Membresías", href: "/membresias", cmsKey: 'nav.link_membresia' },
   { label: "Recursos", href: "/recursos", cmsKey: 'nav.link_recursos' },
+  { label: "Blog", href: "/blog", cmsKey: 'nav.link_blog' },
   { label: "Tienda", href: "/tienda", cmsKey: 'nav.link_tienda' },
   { label: "Aula", href: "/aula", cmsKey: 'nav.link_aula' },
 ];
