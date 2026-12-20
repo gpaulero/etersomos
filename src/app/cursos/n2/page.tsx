@@ -35,9 +35,9 @@ import {
 import { initiateCoursePayment } from "@/lib/course-payment";
 import FormPausedBanner from "@/components/form-paused-banner";
 
-const PRICE_ARS = 60000;
+const PRICE_ARS = 65000;
 const PRICE_USD = 50;
-const DISCOUNT_ARS = 54000;
+const DISCOUNT_ARS = 58500;
 const DISCOUNT_USD = 45;
 
 interface FormErrors {
@@ -456,7 +456,7 @@ export default function N2Page() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-violet-400 mt-0.5">•</span>
-<span className="flex-1 min-w-0">                    Como fui mamá hace poquito estoy retomando actividades de a poco 🥰, por ahora mi disponibilidad es de lunes a viernes de 18 a 20 hs ARG. Y sábados de 10 a 14 hs ARG. Más abajo podrás indicarme la disponibilidad que prefieras así coordinamos.</span>
+<span className="flex-1 min-w-0">                    Como fui mamá hace poquito estoy retomando actividades de a poco 🥰, por ahora mi disponibilidad es de lunes a jueves de 17.30 a 20 hs ARG. Y viernes de 9 a 17 hs ARG. Más abajo podrás indicarme la disponibilidad que prefieras así coordinamos.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-violet-400 mt-0.5">•</span>
@@ -473,7 +473,7 @@ export default function N2Page() {
                 <ul className="space-y-2 text-sm text-foreground/60">
                   <li className="flex items-start gap-2">
                     <span className="text-violet-400 mt-0.5">•</span>
-<span className="flex-1 min-w-0">                    Argentina: <strong className="text-foreground/80">$60.000 ARS</strong>, mediante Mercado Pago o transferencia bancaria. También podés abonar en cuotas.</span>
+<span className="flex-1 min-w-0">                    Argentina: <strong className="text-foreground/80">$65.000 ARS</strong>, mediante Mercado Pago o transferencia bancaria. También podés abonar en cuotas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-violet-400 mt-0.5">•</span>
@@ -485,7 +485,7 @@ export default function N2Page() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-violet-400 mt-0.5">•</span>
-<span className="flex-1 min-w-0">                    <strong className="text-foreground/80">Beneficio:</strong> quienes hayan realizado conmigo el Nivel 1 tienen un 10% de descuento ($54.000 ARS / USD 45).</span>
+<span className="flex-1 min-w-0">                    <strong className="text-foreground/80">Beneficio:</strong> quienes hayan realizado conmigo el Nivel 1 tienen un 10% de descuento ($58.500 ARS / USD 45).</span>
                   </li>
                 </ul>
               </div>

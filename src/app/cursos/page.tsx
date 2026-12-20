@@ -22,11 +22,11 @@ export default function CursosPage() {
   const n1TeoricoUsd = cmsNumber(cmsMap, 'courses.n1teorico_price_usd', 0);
   const n1TeoricoBadgeRaw = cmsValue(cmsMap, 'courses.n1teorico_badge', '');
 
-  const n1PracticaArs = cmsNumber(cmsMap, 'courses.n1practica_price_ars', 45000);
+  const n1PracticaArs = cmsNumber(cmsMap, 'courses.n1practica_price_ars', 50000);
   const n1PracticaUsd = cmsNumber(cmsMap, 'courses.n1practica_price_usd', 35);
   const n1PracticaBadgeRaw = cmsValue(cmsMap, 'courses.n1practica_badge', 'Más Elegido');
 
-  const n2Ars = cmsNumber(cmsMap, 'courses.n2_price_ars', 60000);
+  const n2Ars = cmsNumber(cmsMap, 'courses.n2_price_ars', 65000);
   const n2Usd = cmsNumber(cmsMap, 'courses.n2_price_usd', 50);
   const n2BadgeRaw = cmsValue(cmsMap, 'courses.n2_badge', '');
 

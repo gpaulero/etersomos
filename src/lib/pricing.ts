@@ -32,8 +32,8 @@ export const readingPrice: PriceEntry = { ars: 20000, usd: 20 };
  * Course prices — based on Fernanda's actual Google Forms
  *
  * Course 1 – Solo Teórico:        VOLUNTARY CONTRIBUTION (no fixed price)
- * Course 2 – Práctica Incluida:    ARS $45.000 / USD $35
- * Course 3 – Nivel 2 Completo:     ARS $60.000 / USD $50  (with 10% discount: $54.000 / $45)
+ * Course 2 – Práctica Incluida:    ARS $50.000 / USD $35
+ * Course 3 – Nivel 2 Completo:     ARS $65.000 / USD $50  (with 10% discount: $58.500 / $45)
  * Course 4 – Ambos Cursos:         ARS $85.000 / USD $65
  */
 export const coursePricing = {
@@ -47,16 +47,16 @@ export const coursePricing = {
   "n1-practica": {
     name: "1er Nivel con Práctica Incluida – Aprendé a Conectar con el Campo Akashico",
     voluntary: false,
-    ars: 45000,
+    ars: 50000,
     usd: 35,
     description: "Material teórico + 2 clases prácticas individuales por videollamada.",
   },
   "n2-completo": {
     name: "2do Nivel – Aprendé a Consultar los Registros Akashicos de Otras Personas",
     voluntary: false,
-    ars: 60000,
+    ars: 65000,
     usd: 50,
-    discountArs: 54000,
+    discountArs: 58500,
     discountUsd: 45,
     description: "Curso teórico/práctico completo para leer Registros de terceros.",
   },

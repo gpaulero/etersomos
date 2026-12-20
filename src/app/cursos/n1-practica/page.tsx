@@ -35,7 +35,7 @@ import {
 import { initiateCoursePayment } from "@/lib/course-payment";
 import FormPausedBanner from "@/components/form-paused-banner";
 
-const PRICE_ARS = 45000;
+const PRICE_ARS = 50000;
 const PRICE_USD = 35;
 
 interface FormErrors {
@@ -345,7 +345,7 @@ export default function N1PracticaPage() {
                 </h3>
                 <div className="space-y-3 text-sm text-foreground/60 leading-relaxed">
                   <p>
-                    Como fui mamá hace poquito estoy retomando actividades de a poco 🥰, por ahora mi disponibilidad es de lunes a viernes de 18 a 20 hs ARG. Y sábados de 10 a 14 hs ARG. Más abajo podrás indicarme la disponibilidad que prefieras así coordinamos.
+                    Como fui mamá hace poquito estoy retomando actividades de a poco 🥰, por ahora mi disponibilidad es de lunes a jueves de 17.30 a 20 hs ARG. Y viernes de 9 a 17 hs ARG. Más abajo podrás indicarme la disponibilidad que prefieras así coordinamos.
                   </p>
                   <p>
                     Las 2 prácticas deben completarse dentro de los <strong className="text-foreground/80">30 días</strong> posteriores
@@ -387,7 +387,7 @@ export default function N1PracticaPage() {
                 <ul className="space-y-2 text-sm text-foreground/60">
                   <li className="flex items-start gap-2">
                     <span className="text-violet-400 mt-0.5">•</span>
-<span className="flex-1 min-w-0">                    Argentina: <strong className="text-foreground/80">$45.000 ARS</strong>, mediante Mercado Pago o transferencia bancaria.</span>
+<span className="flex-1 min-w-0">                    Argentina: <strong className="text-foreground/80">$50.000 ARS</strong>, mediante Mercado Pago o transferencia bancaria.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-violet-400 mt-0.5">•</span>
@@ -526,8 +526,8 @@ export default function N1PracticaPage() {
               </Field>
 
               {/* Disponibilidad */}
-              <Field label="Disponibilidad horaria (lunes a viernes)" required error={errors.disponibilidad}>
-                <Textarea placeholder="Ej: Lunes y miércoles de 18 a 20hs" rows={2} value={disponibilidad} onChange={(e) => setDisponibilidad(e.target.value)} className={errors.disponibilidad ? errorInputClass : inputClass} />
+              <Field label="Disponibilidad horaria (lunes a jueves 17.30–20 / viernes 9–17)" required error={errors.disponibilidad}>
+                <Textarea placeholder="Ej: Lunes y miércoles de 17.30 a 20hs" rows={2} value={disponibilidad} onChange={(e) => setDisponibilidad(e.target.value)} className={errors.disponibilidad ? errorInputClass : inputClass} />
               </Field>
 
               {/* Temas para prácticas */}
