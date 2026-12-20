@@ -4,6 +4,7 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import ChunkGuard from "@/components/chunk-guard";
 import GiftCardPopup from "@/components/gift-card-popup";
+import CopyGuard from "@/components/copy-guard";
 import { SiteContentProvider } from "@/hooks/use-site-content";
 import { LocalBusinessJsonLd, FAQJsonLd } from "@/components/json-ld";
 
@@ -122,6 +123,7 @@ export default function RootLayout({
         <Toaster />
         <ChunkGuard />
         <GiftCardPopup />
+        <CopyGuard />
       </body>
     </html>
   );

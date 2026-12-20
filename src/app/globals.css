@@ -151,12 +151,17 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2a2520;
+  background: linear-gradient(180deg, #8b5cf6, #5b21b6);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #453e36;
+  background: #a78bfa;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #7c3aed #0f0d0b;
 }
 
 /* Glow effects — warm, subtle */
@@ -249,4 +254,22 @@
   .animate-twinkle {
     animation-duration: 5s !important;
   }
+}
+
+/* ── Protección anti-copia (disuasión de UX) ── */
+.copy-protected body {
+  -webkit-user-select: none;
+  user-select: none;
+}
+.copy-protected input,
+.copy-protected textarea,
+.copy-protected select,
+.copy-protected [contenteditable="true"],
+.copy-protected .allow-select,
+.copy-protected .allow-select * {
+  -webkit-user-select: text;
+  user-select: text;
+}
+.copy-protected img {
+  -webkit-user-drag: none;
 }
